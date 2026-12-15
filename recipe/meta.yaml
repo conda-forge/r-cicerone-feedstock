@@ -3,7 +3,7 @@
 
 package:
   name: r-cicerone
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: b046694c964bd8cbf1bb83434693f1eba7c6b15fbcf300de67758293803871fc
 
 build:
-  number: 1
+  number: 2
   noarch: generic
   rpaths:
     - lib/R/lib/
